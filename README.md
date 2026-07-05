@@ -1,6 +1,5 @@
 # 💫 About Me:
-👩‍💻 I’m currently working on:<br>Building modern, user-friendly web applications with a focus on clean design and performance.<br><br>🤝 I’m looking to collaborate on:<br>Creative frontend projects and open-source tools.<br><br>🌱 I’m currently learning:<br>Advanced JavaScript frameworks and UI/UX design principles.
-
+👨‍💻 I’m currently working on:<br>Building full-stack web applications using React while learning Java backend development and improving my Data Structures & Algorithms skills.<br><br>🤝 I’m looking to collaborate on:<br>Open-source projects, frontend applications, and full-stack web development projects.<br><br>🌱 I’m currently learning:<br>Java Backend Development (Servlets, JDBC, Databases), Data Structures & Algorithms in Java, and modern web development best practices.<br><br>🎯 My goal:<br>To become a skilled full-stack developer by building real-world projects, contributing to open source, and continuously improving my software engineering skills.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vaibhavyadav009) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vaibhavyadav4540@gmail.com) 
